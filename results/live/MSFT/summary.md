@@ -1,6 +1,6 @@
 # MSFT: Avellaneda-Stoikov on real IEX data, day by day
 
-- Traded days: 42 (2026-10-02 to 2026-12-02)
+- Traded days: 43 (2026-10-02 to 2026-12-03)
 - Calibration-only days: 2; days without IEX data: 1
 
 - IEX only: Alpaca's free plan carries the IEX exchange's own quotes and trades, a few percent of US volume. The strategy is simulated as if it quoted on IEX alone.
@@ -12,8 +12,8 @@
 
 Inventory strategy, risk aversion 2 ticks per lot.
 
-- **conservative**: mean daily P&L -117796.85 [-141839.19, -96278.56] dollars (negative); 0 of 42 days positive; 4950 fills a day; 5 s markout -60.193 [-71.209, -51.002] ticks per fill (negative is against us).
-- **optimistic**: mean daily P&L -118415.46 [-142492.28, -96811.45] dollars (negative); 0 of 42 days positive; 5150 fills a day; 5 s markout -58.467 [-69.454, -49.462] ticks per fill (negative is against us).
+- **conservative**: mean daily P&L -117260.93 [-140399.97, -96078.99] dollars (negative); 0 of 43 days positive; 4977 fills a day; 5 s markout -59.711 [-69.977, -50.692] ticks per fill (negative is against us).
+- **optimistic**: mean daily P&L -117860.79 [-141018.17, -96525.96] dollars (negative); 0 of 43 days positive; 5176 fills a day; 5 s markout -58.013 [-68.178, -49.323] ticks per fill (negative is against us).
 
 ## Every setting
 
@@ -21,18 +21,18 @@ Mean over days, 95% bootstrap interval over days in brackets.
 
 | rule | strategy | risk aversion (ticks) | daily P&L ($) | verdict | positive days | fills/day | 5 s markout (ticks) |
 |---|---|---|---|---|---|---|---|
-| conservative | inventory | 1 | -120272.81 [-145133.78, -98062.18] | negative | 0/42 | 4876 | -60.376 [-71.688, -51.033] |
-| conservative | symmetric | 1 | -126311.08 [-154966.54, -101255.36] | negative | 0/42 | 4772 | -60.112 [-71.413, -50.694] |
-| conservative | inventory | 2 | -117796.85 [-141839.19, -96278.56] | negative | 0/42 | 4950 | -60.193 [-71.209, -51.002] |
-| conservative | symmetric | 2 | -125823.03 [-154275.02, -100866.93] | negative | 0/42 | 4735 | -60.443 [-71.788, -50.972] |
-| conservative | inventory | 4 | -113242.34 [-136252.72, -92020.58] | negative | 0/42 | 4952 | -60.751 [-71.901, -51.555] |
-| conservative | symmetric | 4 | -125024.87 [-153215.19, -100208.76] | negative | 0/42 | 4661 | -61.059 [-72.479, -51.514] |
-| optimistic | inventory | 1 | -121099.50 [-145847.23, -98793.97] | negative | 0/42 | 5083 | -58.504 [-69.598, -49.471] |
-| optimistic | symmetric | 1 | -127366.41 [-156135.94, -102106.84] | negative | 0/42 | 4977 | -58.151 [-69.289, -49.057] |
-| optimistic | inventory | 2 | -118415.46 [-142492.28, -96811.45] | negative | 0/42 | 5150 | -58.467 [-69.454, -49.462] |
-| optimistic | symmetric | 2 | -126867.94 [-155484.27, -101720.85] | negative | 0/42 | 4930 | -58.573 [-69.732, -49.409] |
-| optimistic | inventory | 4 | -113810.51 [-136922.83, -92459.16] | negative | 0/42 | 5151 | -59.038 [-70.054, -50.022] |
-| optimistic | symmetric | 4 | -125942.95 [-154450.91, -101052.74] | negative | 0/42 | 4846 | -59.357 [-70.602, -50.022] |
+| conservative | inventory | 1 | -119844.76 [-142925.02, -98335.24] | negative | 0/43 | 4904 | -59.862 [-70.258, -50.683] |
+| conservative | symmetric | 1 | -126446.11 [-152527.22, -101224.70] | negative | 0/43 | 4797 | -59.554 [-70.063, -50.259] |
+| conservative | inventory | 2 | -117260.93 [-140399.97, -96078.99] | negative | 0/43 | 4977 | -59.711 [-69.977, -50.692] |
+| conservative | symmetric | 2 | -125962.94 [-152291.15, -100707.26] | negative | 0/43 | 4759 | -59.880 [-70.428, -50.530] |
+| conservative | inventory | 4 | -112608.09 [-135080.97, -92041.86] | negative | 0/43 | 4978 | -60.281 [-70.552, -51.313] |
+| conservative | symmetric | 4 | -125222.61 [-151334.74, -100078.88] | negative | 0/43 | 4685 | -60.490 [-71.103, -51.051] |
+| optimistic | inventory | 1 | -120636.75 [-143962.54, -99043.57] | negative | 0/43 | 5111 | -58.016 [-68.220, -49.214] |
+| optimistic | symmetric | 1 | -127487.16 [-153666.08, -102163.30] | negative | 0/43 | 5001 | -57.628 [-67.718, -48.745] |
+| optimistic | inventory | 2 | -117860.79 [-141018.17, -96525.96] | negative | 0/43 | 5176 | -58.013 [-68.178, -49.323] |
+| optimistic | symmetric | 2 | -126964.19 [-153115.00, -101723.96] | negative | 0/43 | 4954 | -58.042 [-68.184, -49.106] |
+| optimistic | inventory | 4 | -113158.21 [-135742.98, -92556.94] | negative | 0/43 | 5175 | -58.595 [-68.634, -49.903] |
+| optimistic | symmetric | 4 | -126054.73 [-152172.60, -101027.84] | negative | 0/43 | 4870 | -58.813 [-69.204, -49.705] |
 
 ## Does inventory control help?
 
@@ -40,12 +40,12 @@ Daily P&L of the inventory strategy minus the symmetric one, paired by day.
 
 | rule | risk aversion (ticks) | inventory minus symmetric ($/day) | verdict |
 |---|---|---|---|
-| conservative | 1 | 6038.27 [-1174.52, 14390.59] | not established |
-| conservative | 2 | 8026.18 [-797.21, 18107.21] | not established |
-| conservative | 4 | 11782.53 [1468.87, 23453.98] | positive |
-| optimistic | 1 | 6266.91 [-1206.58, 14657.15] | not established |
-| optimistic | 2 | 8452.49 [-767.25, 18755.26] | not established |
-| optimistic | 4 | 12132.44 [1710.57, 23954.03] | positive |
+| conservative | 1 | 6601.36 [-579.78, 14158.75] | not established |
+| conservative | 2 | 8702.01 [-257.50, 17932.66] | not established |
+| conservative | 4 | 12614.52 [2551.19, 23201.11] | positive |
+| optimistic | 1 | 6850.42 [-680.54, 14563.46] | not established |
+| optimistic | 2 | 9103.39 [-122.99, 18640.61] | not established |
+| optimistic | 4 | 12896.52 [2725.82, 23619.59] | positive |
 
 ## Day by day
 
@@ -100,3 +100,4 @@ Inventory strategy at 2 ticks.
 | 2026-11-30 | 0.21683 | 0.1832 / 6.5 | -48589.86 | -49792.63 | 3881 | -37.674 | 100% quoted, 20903 trades |
 | 2026-12-01 | 0.21223 | 0.1612 / 8.3 | -95975.23 | -96293.23 | 7827 | -30.113 | 100% quoted, 20486 trades |
 | 2026-12-02 | 0.20776 | 0.1594 / 6.7 | -55517.43 | -56410.29 | 3415 | -40.778 | 100% quoted, 16428 trades |
+| 2026-12-03 | 0.19975 | 0.1575 / 7.4 | -94752.41 | -94565.02 | 6141 | -39.451 | 100% quoted, 17565 trades |
