@@ -27,141 +27,144 @@ text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 <text class="tick" x="56" y="80.0" text-anchor="end">0</text>
 <line class="axis" x1="64" x2="616" y1="312" y2="312"/>
 <text class="tick" x="64.0" y="330" text-anchor="middle">1</text>
-<text class="tick" x="76.8" y="330" text-anchor="middle">2</text>
-<text class="tick" x="89.7" y="330" text-anchor="middle">3</text>
-<text class="tick" x="102.5" y="330" text-anchor="middle">4</text>
-<text class="tick" x="115.3" y="330" text-anchor="middle">5</text>
-<text class="tick" x="128.2" y="330" text-anchor="middle">6</text>
-<text class="tick" x="141.0" y="330" text-anchor="middle">7</text>
-<text class="tick" x="153.9" y="330" text-anchor="middle">8</text>
-<text class="tick" x="166.7" y="330" text-anchor="middle">9</text>
-<text class="tick" x="179.5" y="330" text-anchor="middle">10</text>
-<text class="tick" x="192.4" y="330" text-anchor="middle">11</text>
-<text class="tick" x="205.2" y="330" text-anchor="middle">12</text>
-<text class="tick" x="218.0" y="330" text-anchor="middle">13</text>
-<text class="tick" x="230.9" y="330" text-anchor="middle">14</text>
-<text class="tick" x="243.7" y="330" text-anchor="middle">15</text>
-<text class="tick" x="256.6" y="330" text-anchor="middle">16</text>
-<text class="tick" x="269.4" y="330" text-anchor="middle">17</text>
-<text class="tick" x="282.2" y="330" text-anchor="middle">18</text>
-<text class="tick" x="295.1" y="330" text-anchor="middle">19</text>
-<text class="tick" x="307.9" y="330" text-anchor="middle">20</text>
-<text class="tick" x="320.7" y="330" text-anchor="middle">21</text>
-<text class="tick" x="333.6" y="330" text-anchor="middle">22</text>
-<text class="tick" x="346.4" y="330" text-anchor="middle">23</text>
-<text class="tick" x="359.3" y="330" text-anchor="middle">24</text>
-<text class="tick" x="372.1" y="330" text-anchor="middle">25</text>
-<text class="tick" x="384.9" y="330" text-anchor="middle">26</text>
-<text class="tick" x="397.8" y="330" text-anchor="middle">27</text>
-<text class="tick" x="410.6" y="330" text-anchor="middle">28</text>
-<text class="tick" x="423.4" y="330" text-anchor="middle">29</text>
-<text class="tick" x="436.3" y="330" text-anchor="middle">30</text>
-<text class="tick" x="449.1" y="330" text-anchor="middle">31</text>
-<text class="tick" x="462.0" y="330" text-anchor="middle">32</text>
-<text class="tick" x="474.8" y="330" text-anchor="middle">33</text>
-<text class="tick" x="487.6" y="330" text-anchor="middle">34</text>
-<text class="tick" x="500.5" y="330" text-anchor="middle">35</text>
-<text class="tick" x="513.3" y="330" text-anchor="middle">36</text>
-<text class="tick" x="526.1" y="330" text-anchor="middle">37</text>
-<text class="tick" x="539.0" y="330" text-anchor="middle">38</text>
-<text class="tick" x="551.8" y="330" text-anchor="middle">39</text>
-<text class="tick" x="564.7" y="330" text-anchor="middle">40</text>
-<text class="tick" x="577.5" y="330" text-anchor="middle">41</text>
-<text class="tick" x="590.3" y="330" text-anchor="middle">42</text>
-<text class="tick" x="603.2" y="330" text-anchor="middle">43</text>
-<text class="tick" x="616.0" y="330" text-anchor="middle">44</text>
+<text class="tick" x="76.5" y="330" text-anchor="middle">2</text>
+<text class="tick" x="89.1" y="330" text-anchor="middle">3</text>
+<text class="tick" x="101.6" y="330" text-anchor="middle">4</text>
+<text class="tick" x="114.2" y="330" text-anchor="middle">5</text>
+<text class="tick" x="126.7" y="330" text-anchor="middle">6</text>
+<text class="tick" x="139.3" y="330" text-anchor="middle">7</text>
+<text class="tick" x="151.8" y="330" text-anchor="middle">8</text>
+<text class="tick" x="164.4" y="330" text-anchor="middle">9</text>
+<text class="tick" x="176.9" y="330" text-anchor="middle">10</text>
+<text class="tick" x="189.5" y="330" text-anchor="middle">11</text>
+<text class="tick" x="202.0" y="330" text-anchor="middle">12</text>
+<text class="tick" x="214.5" y="330" text-anchor="middle">13</text>
+<text class="tick" x="227.1" y="330" text-anchor="middle">14</text>
+<text class="tick" x="239.6" y="330" text-anchor="middle">15</text>
+<text class="tick" x="252.2" y="330" text-anchor="middle">16</text>
+<text class="tick" x="264.7" y="330" text-anchor="middle">17</text>
+<text class="tick" x="277.3" y="330" text-anchor="middle">18</text>
+<text class="tick" x="289.8" y="330" text-anchor="middle">19</text>
+<text class="tick" x="302.4" y="330" text-anchor="middle">20</text>
+<text class="tick" x="314.9" y="330" text-anchor="middle">21</text>
+<text class="tick" x="327.5" y="330" text-anchor="middle">22</text>
+<text class="tick" x="340.0" y="330" text-anchor="middle">23</text>
+<text class="tick" x="352.5" y="330" text-anchor="middle">24</text>
+<text class="tick" x="365.1" y="330" text-anchor="middle">25</text>
+<text class="tick" x="377.6" y="330" text-anchor="middle">26</text>
+<text class="tick" x="390.2" y="330" text-anchor="middle">27</text>
+<text class="tick" x="402.7" y="330" text-anchor="middle">28</text>
+<text class="tick" x="415.3" y="330" text-anchor="middle">29</text>
+<text class="tick" x="427.8" y="330" text-anchor="middle">30</text>
+<text class="tick" x="440.4" y="330" text-anchor="middle">31</text>
+<text class="tick" x="452.9" y="330" text-anchor="middle">32</text>
+<text class="tick" x="465.5" y="330" text-anchor="middle">33</text>
+<text class="tick" x="478.0" y="330" text-anchor="middle">34</text>
+<text class="tick" x="490.5" y="330" text-anchor="middle">35</text>
+<text class="tick" x="503.1" y="330" text-anchor="middle">36</text>
+<text class="tick" x="515.6" y="330" text-anchor="middle">37</text>
+<text class="tick" x="528.2" y="330" text-anchor="middle">38</text>
+<text class="tick" x="540.7" y="330" text-anchor="middle">39</text>
+<text class="tick" x="553.3" y="330" text-anchor="middle">40</text>
+<text class="tick" x="565.8" y="330" text-anchor="middle">41</text>
+<text class="tick" x="578.4" y="330" text-anchor="middle">42</text>
+<text class="tick" x="590.9" y="330" text-anchor="middle">43</text>
+<text class="tick" x="603.5" y="330" text-anchor="middle">44</text>
+<text class="tick" x="616.0" y="330" text-anchor="middle">45</text>
 <text class="sub" x="340.0" y="350" text-anchor="middle">traded day</text>
 <line class="ref" x1="64" x2="616" y1="76.0" y2="76.0"/>
-<polyline class="line s2" points="64.0,78.8 76.8,81.4 89.7,82.4 102.5,82.8 115.3,91.1 128.2,93.2 141.0,95.6 153.9,97.5 166.7,102.4 179.5,103.4 192.4,107.3 205.2,112.1 218.0,114.2 230.9,116.9 243.7,120.4 256.6,130.3 269.4,129.9 282.2,132.3 295.1,144.8 307.9,159.0 320.7,165.0 333.6,167.7 346.4,170.2 359.3,191.7 372.1,195.7 384.9,200.0 397.8,204.5 410.6,212.0 423.4,216.5 436.3,216.0 449.1,220.6 462.0,223.0 474.8,220.0 487.6,241.2 500.5,258.3 513.3,261.1 526.1,265.1 539.0,271.3 551.8,278.8 564.7,282.6 577.5,287.4 590.3,280.6 603.2,288.9 616.0,284.0"/>
+<polyline class="line s2" points="64.0,78.8 76.5,81.4 89.1,82.4 101.6,82.8 114.2,91.1 126.7,93.2 139.3,95.6 151.8,97.5 164.4,102.4 176.9,103.4 189.5,107.3 202.0,112.1 214.5,114.2 227.1,116.9 239.6,120.4 252.2,130.3 264.7,129.9 277.3,132.3 289.8,144.8 302.4,159.0 314.9,165.0 327.5,167.7 340.0,170.2 352.5,191.7 365.1,195.7 377.6,200.0 390.2,204.5 402.7,212.0 415.3,216.5 427.8,216.0 440.4,220.6 452.9,223.0 465.5,220.0 478.0,241.2 490.5,258.3 503.1,261.1 515.6,265.1 528.2,271.3 540.7,278.8 553.3,282.6 565.8,287.4 578.4,280.6 590.9,288.9 603.5,284.0 616.0,292.2"/>
 <circle class="dot f2" cx="64.0" cy="78.8" r="7"><title>symmetric: -23,787 at traded day 1</title></circle>
-<circle class="dot f2" cx="76.8" cy="81.4" r="7"><title>symmetric: -45,971 at traded day 2</title></circle>
-<circle class="dot f2" cx="89.7" cy="82.4" r="7"><title>symmetric: -53,938 at traded day 3</title></circle>
-<circle class="dot f2" cx="102.5" cy="82.8" r="7"><title>symmetric: -57,485 at traded day 4</title></circle>
-<circle class="dot f2" cx="115.3" cy="91.1" r="7"><title>symmetric: -128,095 at traded day 5</title></circle>
-<circle class="dot f2" cx="128.2" cy="93.2" r="7"><title>symmetric: -146,117 at traded day 6</title></circle>
-<circle class="dot f2" cx="141.0" cy="95.6" r="7"><title>symmetric: -166,436 at traded day 7</title></circle>
-<circle class="dot f2" cx="153.9" cy="97.5" r="7"><title>symmetric: -182,393 at traded day 8</title></circle>
-<circle class="dot f2" cx="166.7" cy="102.4" r="7"><title>symmetric: -223,776 at traded day 9</title></circle>
-<circle class="dot f2" cx="179.5" cy="103.4" r="7"><title>symmetric: -232,415 at traded day 10</title></circle>
-<circle class="dot f2" cx="192.4" cy="107.3" r="7"><title>symmetric: -265,483 at traded day 11</title></circle>
-<circle class="dot f2" cx="205.2" cy="112.1" r="7"><title>symmetric: -306,347 at traded day 12</title></circle>
-<circle class="dot f2" cx="218.0" cy="114.2" r="7"><title>symmetric: -323,980 at traded day 13</title></circle>
-<circle class="dot f2" cx="230.9" cy="116.9" r="7"><title>symmetric: -346,702 at traded day 14</title></circle>
-<circle class="dot f2" cx="243.7" cy="120.4" r="7"><title>symmetric: -376,230 at traded day 15</title></circle>
-<circle class="dot f2" cx="256.6" cy="130.3" r="7"><title>symmetric: -460,531 at traded day 16</title></circle>
-<circle class="dot f2" cx="269.4" cy="129.9" r="7"><title>symmetric: -456,736 at traded day 17</title></circle>
-<circle class="dot f2" cx="282.2" cy="132.3" r="7"><title>symmetric: -477,199 at traded day 18</title></circle>
-<circle class="dot f2" cx="295.1" cy="144.8" r="7"><title>symmetric: -583,105 at traded day 19</title></circle>
-<circle class="dot f2" cx="307.9" cy="159.0" r="7"><title>symmetric: -703,403 at traded day 20</title></circle>
-<circle class="dot f2" cx="320.7" cy="165.0" r="7"><title>symmetric: -754,544 at traded day 21</title></circle>
-<circle class="dot f2" cx="333.6" cy="167.7" r="7"><title>symmetric: -776,906 at traded day 22</title></circle>
-<circle class="dot f2" cx="346.4" cy="170.2" r="7"><title>symmetric: -798,099 at traded day 23</title></circle>
-<circle class="dot f2" cx="359.3" cy="191.7" r="7"><title>symmetric: -980,386 at traded day 24</title></circle>
-<circle class="dot f2" cx="372.1" cy="195.7" r="7"><title>symmetric: -1,014,038 at traded day 25</title></circle>
-<circle class="dot f2" cx="384.9" cy="200.0" r="7"><title>symmetric: -1,050,786 at traded day 26</title></circle>
-<circle class="dot f2" cx="397.8" cy="204.5" r="7"><title>symmetric: -1,089,102 at traded day 27</title></circle>
-<circle class="dot f2" cx="410.6" cy="212.0" r="7"><title>symmetric: -1,152,353 at traded day 28</title></circle>
-<circle class="dot f2" cx="423.4" cy="216.5" r="7"><title>symmetric: -1,190,872 at traded day 29</title></circle>
-<circle class="dot f2" cx="436.3" cy="216.0" r="7"><title>symmetric: -1,186,045 at traded day 30</title></circle>
-<circle class="dot f2" cx="449.1" cy="220.6" r="7"><title>symmetric: -1,225,160 at traded day 31</title></circle>
-<circle class="dot f2" cx="462.0" cy="223.0" r="7"><title>symmetric: -1,245,715 at traded day 32</title></circle>
-<circle class="dot f2" cx="474.8" cy="220.0" r="7"><title>symmetric: -1,220,363 at traded day 33</title></circle>
-<circle class="dot f2" cx="487.6" cy="241.2" r="7"><title>symmetric: -1,399,897 at traded day 34</title></circle>
-<circle class="dot f2" cx="500.5" cy="258.3" r="7"><title>symmetric: -1,545,068 at traded day 35</title></circle>
-<circle class="dot f2" cx="513.3" cy="261.1" r="7"><title>symmetric: -1,568,488 at traded day 36</title></circle>
-<circle class="dot f2" cx="526.1" cy="265.1" r="7"><title>symmetric: -1,602,322 at traded day 37</title></circle>
-<circle class="dot f2" cx="539.0" cy="271.3" r="7"><title>symmetric: -1,654,995 at traded day 38</title></circle>
-<circle class="dot f2" cx="551.8" cy="278.8" r="7"><title>symmetric: -1,718,586 at traded day 39</title></circle>
-<circle class="dot f2" cx="564.7" cy="282.6" r="7"><title>symmetric: -1,750,957 at traded day 40</title></circle>
-<circle class="dot f2" cx="577.5" cy="287.4" r="7"><title>symmetric: -1,791,285 at traded day 41</title></circle>
-<circle class="dot f2" cx="590.3" cy="280.6" r="7"><title>symmetric: -1,734,309 at traded day 42</title></circle>
-<circle class="dot f2" cx="603.2" cy="288.9" r="7"><title>symmetric: -1,804,547 at traded day 43</title></circle>
-<circle class="dot f2" cx="616.0" cy="284.0" r="7"><title>symmetric: -1,762,325 at traded day 44</title></circle>
-<polyline class="line s1" points="64.0,79.5 76.8,81.9 89.7,83.1 102.5,84.4 115.3,91.2 128.2,93.3 141.0,94.7 153.9,102.7 166.7,103.9 179.5,105.7 192.4,110.0 205.2,112.9 218.0,115.2 230.9,120.8 243.7,124.8 256.6,135.5 269.4,135.8 282.2,137.3 295.1,141.2 307.9,149.5 320.7,157.3 333.6,162.2 346.4,171.1 359.3,188.6 372.1,195.9 384.9,199.8 397.8,203.2 410.6,207.5 423.4,210.6 436.3,213.1 449.1,217.9 462.0,221.6 474.8,225.2 487.6,234.6 500.5,245.1 513.3,250.3 526.1,252.3 539.0,257.8 551.8,264.5 564.7,268.0 577.5,273.1 590.3,274.8 603.2,281.1 616.0,284.8"/>
+<circle class="dot f2" cx="76.5" cy="81.4" r="7"><title>symmetric: -45,971 at traded day 2</title></circle>
+<circle class="dot f2" cx="89.1" cy="82.4" r="7"><title>symmetric: -53,938 at traded day 3</title></circle>
+<circle class="dot f2" cx="101.6" cy="82.8" r="7"><title>symmetric: -57,485 at traded day 4</title></circle>
+<circle class="dot f2" cx="114.2" cy="91.1" r="7"><title>symmetric: -128,095 at traded day 5</title></circle>
+<circle class="dot f2" cx="126.7" cy="93.2" r="7"><title>symmetric: -146,117 at traded day 6</title></circle>
+<circle class="dot f2" cx="139.3" cy="95.6" r="7"><title>symmetric: -166,436 at traded day 7</title></circle>
+<circle class="dot f2" cx="151.8" cy="97.5" r="7"><title>symmetric: -182,393 at traded day 8</title></circle>
+<circle class="dot f2" cx="164.4" cy="102.4" r="7"><title>symmetric: -223,776 at traded day 9</title></circle>
+<circle class="dot f2" cx="176.9" cy="103.4" r="7"><title>symmetric: -232,415 at traded day 10</title></circle>
+<circle class="dot f2" cx="189.5" cy="107.3" r="7"><title>symmetric: -265,483 at traded day 11</title></circle>
+<circle class="dot f2" cx="202.0" cy="112.1" r="7"><title>symmetric: -306,347 at traded day 12</title></circle>
+<circle class="dot f2" cx="214.5" cy="114.2" r="7"><title>symmetric: -323,980 at traded day 13</title></circle>
+<circle class="dot f2" cx="227.1" cy="116.9" r="7"><title>symmetric: -346,702 at traded day 14</title></circle>
+<circle class="dot f2" cx="239.6" cy="120.4" r="7"><title>symmetric: -376,230 at traded day 15</title></circle>
+<circle class="dot f2" cx="252.2" cy="130.3" r="7"><title>symmetric: -460,531 at traded day 16</title></circle>
+<circle class="dot f2" cx="264.7" cy="129.9" r="7"><title>symmetric: -456,736 at traded day 17</title></circle>
+<circle class="dot f2" cx="277.3" cy="132.3" r="7"><title>symmetric: -477,199 at traded day 18</title></circle>
+<circle class="dot f2" cx="289.8" cy="144.8" r="7"><title>symmetric: -583,105 at traded day 19</title></circle>
+<circle class="dot f2" cx="302.4" cy="159.0" r="7"><title>symmetric: -703,403 at traded day 20</title></circle>
+<circle class="dot f2" cx="314.9" cy="165.0" r="7"><title>symmetric: -754,544 at traded day 21</title></circle>
+<circle class="dot f2" cx="327.5" cy="167.7" r="7"><title>symmetric: -776,906 at traded day 22</title></circle>
+<circle class="dot f2" cx="340.0" cy="170.2" r="7"><title>symmetric: -798,099 at traded day 23</title></circle>
+<circle class="dot f2" cx="352.5" cy="191.7" r="7"><title>symmetric: -980,386 at traded day 24</title></circle>
+<circle class="dot f2" cx="365.1" cy="195.7" r="7"><title>symmetric: -1,014,038 at traded day 25</title></circle>
+<circle class="dot f2" cx="377.6" cy="200.0" r="7"><title>symmetric: -1,050,786 at traded day 26</title></circle>
+<circle class="dot f2" cx="390.2" cy="204.5" r="7"><title>symmetric: -1,089,102 at traded day 27</title></circle>
+<circle class="dot f2" cx="402.7" cy="212.0" r="7"><title>symmetric: -1,152,353 at traded day 28</title></circle>
+<circle class="dot f2" cx="415.3" cy="216.5" r="7"><title>symmetric: -1,190,872 at traded day 29</title></circle>
+<circle class="dot f2" cx="427.8" cy="216.0" r="7"><title>symmetric: -1,186,045 at traded day 30</title></circle>
+<circle class="dot f2" cx="440.4" cy="220.6" r="7"><title>symmetric: -1,225,160 at traded day 31</title></circle>
+<circle class="dot f2" cx="452.9" cy="223.0" r="7"><title>symmetric: -1,245,715 at traded day 32</title></circle>
+<circle class="dot f2" cx="465.5" cy="220.0" r="7"><title>symmetric: -1,220,363 at traded day 33</title></circle>
+<circle class="dot f2" cx="478.0" cy="241.2" r="7"><title>symmetric: -1,399,897 at traded day 34</title></circle>
+<circle class="dot f2" cx="490.5" cy="258.3" r="7"><title>symmetric: -1,545,068 at traded day 35</title></circle>
+<circle class="dot f2" cx="503.1" cy="261.1" r="7"><title>symmetric: -1,568,488 at traded day 36</title></circle>
+<circle class="dot f2" cx="515.6" cy="265.1" r="7"><title>symmetric: -1,602,322 at traded day 37</title></circle>
+<circle class="dot f2" cx="528.2" cy="271.3" r="7"><title>symmetric: -1,654,995 at traded day 38</title></circle>
+<circle class="dot f2" cx="540.7" cy="278.8" r="7"><title>symmetric: -1,718,586 at traded day 39</title></circle>
+<circle class="dot f2" cx="553.3" cy="282.6" r="7"><title>symmetric: -1,750,957 at traded day 40</title></circle>
+<circle class="dot f2" cx="565.8" cy="287.4" r="7"><title>symmetric: -1,791,285 at traded day 41</title></circle>
+<circle class="dot f2" cx="578.4" cy="280.6" r="7"><title>symmetric: -1,734,309 at traded day 42</title></circle>
+<circle class="dot f2" cx="590.9" cy="288.9" r="7"><title>symmetric: -1,804,547 at traded day 43</title></circle>
+<circle class="dot f2" cx="603.5" cy="284.0" r="7"><title>symmetric: -1,762,325 at traded day 44</title></circle>
+<circle class="dot f2" cx="616.0" cy="292.2" r="7"><title>symmetric: -1,832,072 at traded day 45</title></circle>
+<polyline class="line s1" points="64.0,79.5 76.5,81.9 89.1,83.1 101.6,84.4 114.2,91.2 126.7,93.3 139.3,94.7 151.8,102.7 164.4,103.9 176.9,105.7 189.5,110.0 202.0,112.9 214.5,115.2 227.1,120.8 239.6,124.8 252.2,135.5 264.7,135.8 277.3,137.3 289.8,141.2 302.4,149.5 314.9,157.3 327.5,162.2 340.0,171.1 352.5,188.6 365.1,195.9 377.6,199.8 390.2,203.2 402.7,207.5 415.3,210.6 427.8,213.1 440.4,217.9 452.9,221.6 465.5,225.2 478.0,234.6 490.5,245.1 503.1,250.3 515.6,252.3 528.2,257.8 540.7,264.5 553.3,268.0 565.8,273.1 578.4,274.8 590.9,281.1 603.5,284.8 616.0,288.3"/>
 <circle class="dot f1" cx="64.0" cy="79.5" r="5"><title>inventory: -30,046 at traded day 1</title></circle>
-<circle class="dot f1" cx="76.8" cy="81.9" r="5"><title>inventory: -50,385 at traded day 2</title></circle>
-<circle class="dot f1" cx="89.7" cy="83.1" r="5"><title>inventory: -60,192 at traded day 3</title></circle>
-<circle class="dot f1" cx="102.5" cy="84.4" r="5"><title>inventory: -70,907 at traded day 4</title></circle>
-<circle class="dot f1" cx="115.3" cy="91.2" r="5"><title>inventory: -128,477 at traded day 5</title></circle>
-<circle class="dot f1" cx="128.2" cy="93.3" r="5"><title>inventory: -146,936 at traded day 6</title></circle>
-<circle class="dot f1" cx="141.0" cy="94.7" r="5"><title>inventory: -158,799 at traded day 7</title></circle>
-<circle class="dot f1" cx="153.9" cy="102.7" r="5"><title>inventory: -226,019 at traded day 8</title></circle>
-<circle class="dot f1" cx="166.7" cy="103.9" r="5"><title>inventory: -236,752 at traded day 9</title></circle>
-<circle class="dot f1" cx="179.5" cy="105.7" r="5"><title>inventory: -251,901 at traded day 10</title></circle>
-<circle class="dot f1" cx="192.4" cy="110.0" r="5"><title>inventory: -287,992 at traded day 11</title></circle>
-<circle class="dot f1" cx="205.2" cy="112.9" r="5"><title>inventory: -312,910 at traded day 12</title></circle>
-<circle class="dot f1" cx="218.0" cy="115.2" r="5"><title>inventory: -331,820 at traded day 13</title></circle>
-<circle class="dot f1" cx="230.9" cy="120.8" r="5"><title>inventory: -379,238 at traded day 14</title></circle>
-<circle class="dot f1" cx="243.7" cy="124.8" r="5"><title>inventory: -413,547 at traded day 15</title></circle>
-<circle class="dot f1" cx="256.6" cy="135.5" r="5"><title>inventory: -504,452 at traded day 16</title></circle>
-<circle class="dot f1" cx="269.4" cy="135.8" r="5"><title>inventory: -506,808 at traded day 17</title></circle>
-<circle class="dot f1" cx="282.2" cy="137.3" r="5"><title>inventory: -519,130 at traded day 18</title></circle>
-<circle class="dot f1" cx="295.1" cy="141.2" r="5"><title>inventory: -552,330 at traded day 19</title></circle>
-<circle class="dot f1" cx="307.9" cy="149.5" r="5"><title>inventory: -623,113 at traded day 20</title></circle>
-<circle class="dot f1" cx="320.7" cy="157.3" r="5"><title>inventory: -689,012 at traded day 21</title></circle>
-<circle class="dot f1" cx="333.6" cy="162.2" r="5"><title>inventory: -730,286 at traded day 22</title></circle>
-<circle class="dot f1" cx="346.4" cy="171.1" r="5"><title>inventory: -805,895 at traded day 23</title></circle>
-<circle class="dot f1" cx="359.3" cy="188.6" r="5"><title>inventory: -954,215 at traded day 24</title></circle>
-<circle class="dot f1" cx="372.1" cy="195.9" r="5"><title>inventory: -1,016,054 at traded day 25</title></circle>
-<circle class="dot f1" cx="384.9" cy="199.8" r="5"><title>inventory: -1,049,534 at traded day 26</title></circle>
-<circle class="dot f1" cx="397.8" cy="203.2" r="5"><title>inventory: -1,078,288 at traded day 27</title></circle>
-<circle class="dot f1" cx="410.6" cy="207.5" r="5"><title>inventory: -1,114,113 at traded day 28</title></circle>
-<circle class="dot f1" cx="423.4" cy="210.6" r="5"><title>inventory: -1,140,822 at traded day 29</title></circle>
-<circle class="dot f1" cx="436.3" cy="213.1" r="5"><title>inventory: -1,161,502 at traded day 30</title></circle>
-<circle class="dot f1" cx="449.1" cy="217.9" r="5"><title>inventory: -1,202,603 at traded day 31</title></circle>
-<circle class="dot f1" cx="462.0" cy="221.6" r="5"><title>inventory: -1,233,779 at traded day 32</title></circle>
-<circle class="dot f1" cx="474.8" cy="225.2" r="5"><title>inventory: -1,263,997 at traded day 33</title></circle>
-<circle class="dot f1" cx="487.6" cy="234.6" r="5"><title>inventory: -1,344,147 at traded day 34</title></circle>
-<circle class="dot f1" cx="500.5" cy="245.1" r="5"><title>inventory: -1,433,033 at traded day 35</title></circle>
-<circle class="dot f1" cx="513.3" cy="250.3" r="5"><title>inventory: -1,477,110 at traded day 36</title></circle>
-<circle class="dot f1" cx="526.1" cy="252.3" r="5"><title>inventory: -1,494,373 at traded day 37</title></circle>
-<circle class="dot f1" cx="539.0" cy="257.8" r="5"><title>inventory: -1,540,470 at traded day 38</title></circle>
-<circle class="dot f1" cx="551.8" cy="264.5" r="5"><title>inventory: -1,597,372 at traded day 39</title></circle>
-<circle class="dot f1" cx="564.7" cy="268.0" r="5"><title>inventory: -1,627,168 at traded day 40</title></circle>
-<circle class="dot f1" cx="577.5" cy="273.1" r="5"><title>inventory: -1,669,985 at traded day 41</title></circle>
-<circle class="dot f1" cx="590.3" cy="274.8" r="5"><title>inventory: -1,684,412 at traded day 42</title></circle>
-<circle class="dot f1" cx="603.2" cy="281.1" r="5"><title>inventory: -1,737,737 at traded day 43</title></circle>
-<circle class="dot f1" cx="616.0" cy="284.8" r="5"><title>inventory: -1,769,225 at traded day 44</title></circle>
+<circle class="dot f1" cx="76.5" cy="81.9" r="5"><title>inventory: -50,385 at traded day 2</title></circle>
+<circle class="dot f1" cx="89.1" cy="83.1" r="5"><title>inventory: -60,192 at traded day 3</title></circle>
+<circle class="dot f1" cx="101.6" cy="84.4" r="5"><title>inventory: -70,907 at traded day 4</title></circle>
+<circle class="dot f1" cx="114.2" cy="91.2" r="5"><title>inventory: -128,477 at traded day 5</title></circle>
+<circle class="dot f1" cx="126.7" cy="93.3" r="5"><title>inventory: -146,936 at traded day 6</title></circle>
+<circle class="dot f1" cx="139.3" cy="94.7" r="5"><title>inventory: -158,799 at traded day 7</title></circle>
+<circle class="dot f1" cx="151.8" cy="102.7" r="5"><title>inventory: -226,019 at traded day 8</title></circle>
+<circle class="dot f1" cx="164.4" cy="103.9" r="5"><title>inventory: -236,752 at traded day 9</title></circle>
+<circle class="dot f1" cx="176.9" cy="105.7" r="5"><title>inventory: -251,901 at traded day 10</title></circle>
+<circle class="dot f1" cx="189.5" cy="110.0" r="5"><title>inventory: -287,992 at traded day 11</title></circle>
+<circle class="dot f1" cx="202.0" cy="112.9" r="5"><title>inventory: -312,910 at traded day 12</title></circle>
+<circle class="dot f1" cx="214.5" cy="115.2" r="5"><title>inventory: -331,820 at traded day 13</title></circle>
+<circle class="dot f1" cx="227.1" cy="120.8" r="5"><title>inventory: -379,238 at traded day 14</title></circle>
+<circle class="dot f1" cx="239.6" cy="124.8" r="5"><title>inventory: -413,547 at traded day 15</title></circle>
+<circle class="dot f1" cx="252.2" cy="135.5" r="5"><title>inventory: -504,452 at traded day 16</title></circle>
+<circle class="dot f1" cx="264.7" cy="135.8" r="5"><title>inventory: -506,808 at traded day 17</title></circle>
+<circle class="dot f1" cx="277.3" cy="137.3" r="5"><title>inventory: -519,130 at traded day 18</title></circle>
+<circle class="dot f1" cx="289.8" cy="141.2" r="5"><title>inventory: -552,330 at traded day 19</title></circle>
+<circle class="dot f1" cx="302.4" cy="149.5" r="5"><title>inventory: -623,113 at traded day 20</title></circle>
+<circle class="dot f1" cx="314.9" cy="157.3" r="5"><title>inventory: -689,012 at traded day 21</title></circle>
+<circle class="dot f1" cx="327.5" cy="162.2" r="5"><title>inventory: -730,286 at traded day 22</title></circle>
+<circle class="dot f1" cx="340.0" cy="171.1" r="5"><title>inventory: -805,895 at traded day 23</title></circle>
+<circle class="dot f1" cx="352.5" cy="188.6" r="5"><title>inventory: -954,215 at traded day 24</title></circle>
+<circle class="dot f1" cx="365.1" cy="195.9" r="5"><title>inventory: -1,016,054 at traded day 25</title></circle>
+<circle class="dot f1" cx="377.6" cy="199.8" r="5"><title>inventory: -1,049,534 at traded day 26</title></circle>
+<circle class="dot f1" cx="390.2" cy="203.2" r="5"><title>inventory: -1,078,288 at traded day 27</title></circle>
+<circle class="dot f1" cx="402.7" cy="207.5" r="5"><title>inventory: -1,114,113 at traded day 28</title></circle>
+<circle class="dot f1" cx="415.3" cy="210.6" r="5"><title>inventory: -1,140,822 at traded day 29</title></circle>
+<circle class="dot f1" cx="427.8" cy="213.1" r="5"><title>inventory: -1,161,502 at traded day 30</title></circle>
+<circle class="dot f1" cx="440.4" cy="217.9" r="5"><title>inventory: -1,202,603 at traded day 31</title></circle>
+<circle class="dot f1" cx="452.9" cy="221.6" r="5"><title>inventory: -1,233,779 at traded day 32</title></circle>
+<circle class="dot f1" cx="465.5" cy="225.2" r="5"><title>inventory: -1,263,997 at traded day 33</title></circle>
+<circle class="dot f1" cx="478.0" cy="234.6" r="5"><title>inventory: -1,344,147 at traded day 34</title></circle>
+<circle class="dot f1" cx="490.5" cy="245.1" r="5"><title>inventory: -1,433,033 at traded day 35</title></circle>
+<circle class="dot f1" cx="503.1" cy="250.3" r="5"><title>inventory: -1,477,110 at traded day 36</title></circle>
+<circle class="dot f1" cx="515.6" cy="252.3" r="5"><title>inventory: -1,494,373 at traded day 37</title></circle>
+<circle class="dot f1" cx="528.2" cy="257.8" r="5"><title>inventory: -1,540,470 at traded day 38</title></circle>
+<circle class="dot f1" cx="540.7" cy="264.5" r="5"><title>inventory: -1,597,372 at traded day 39</title></circle>
+<circle class="dot f1" cx="553.3" cy="268.0" r="5"><title>inventory: -1,627,168 at traded day 40</title></circle>
+<circle class="dot f1" cx="565.8" cy="273.1" r="5"><title>inventory: -1,669,985 at traded day 41</title></circle>
+<circle class="dot f1" cx="578.4" cy="274.8" r="5"><title>inventory: -1,684,412 at traded day 42</title></circle>
+<circle class="dot f1" cx="590.9" cy="281.1" r="5"><title>inventory: -1,737,737 at traded day 43</title></circle>
+<circle class="dot f1" cx="603.5" cy="284.8" r="5"><title>inventory: -1,769,225 at traded day 44</title></circle>
+<circle class="dot f1" cx="616.0" cy="288.3" r="5"><title>inventory: -1,799,352 at traded day 45</title></circle>
 <circle class="f1" cx="69" cy="60" r="5"/>
 <text class="legend" x="80" y="64">inventory</text>
 <circle class="f2" cx="160" cy="60" r="5"/>
