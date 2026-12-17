@@ -11,8 +11,8 @@ Inventory strategy at 2 ticks of risk aversion. Mean over days with a 95% bootst
 
 | stock | days traded | daily P&L, conservative ($) | daily P&L, optimistic ($) | positive days (cons.) | 5 s markout (ticks, cons.) | inventory minus symmetric (cons., $/day) |
 |---|---|---|---|---|---|---|
-| [AAPL](AAPL/summary.md) | 51 | -43017.81 [-51114.49, -35767.26] (negative) | -43582.68 [-51766.84, -36330.75] (negative) | 0/51 | -23.472 [-25.523, -21.343] | -3095.04 [-8829.57, 1150.21] (not established) |
-| [AMZN](AMZN/summary.md) | 51 | -38703.87 [-46476.35, -32149.01] (negative) | -39045.92 [-46785.54, -32449.29] (negative) | 0/51 | -19.654 [-22.119, -17.364] | -571.91 [-9277.06, 8054.63] (not established) |
-| [GOOG](GOOG/summary.md) | 51 | -36382.86 [-44508.98, -29461.34] (negative) | -36644.75 [-44824.91, -29754.66] (negative) | 0/51 | -27.775 [-30.669, -25.142] | 4871.20 [-1101.43, 11722.05] (not established) |
-| [INTC](INTC/summary.md) | 51 | -8251.17 [-10768.57, -6088.14] (negative) | -8279.63 [-10895.05, -6041.21] (negative) | 0/51 | -8.640 [-10.225, -7.140] | 1119.50 [-754.98, 3124.86] (not established) |
-| [MSFT](MSFT/summary.md) | 51 | -107169.45 [-127642.18, -88758.76] (negative) | -107674.07 [-128211.97, -89080.88] (negative) | 1/51 | -55.087 [-64.329, -46.835] | 9205.30 [860.71, 18199.06] (positive) |
+| [AAPL](AAPL/summary.md) | 52 | -42916.06 [-50741.09, -35273.80] (negative) | -43462.35 [-51232.05, -35783.27] (negative) | 0/52 | -23.371 [-25.343, -21.382] | -3026.67 [-8606.77, 1166.95] (not established) |
+| [AMZN](AMZN/summary.md) | 52 | -38587.15 [-45727.51, -31971.74] (negative) | -38922.12 [-46112.29, -32325.85] (negative) | 0/52 | -19.679 [-22.358, -17.434] | -176.55 [-9065.07, 8552.28] (not established) |
+| [GOOG](GOOG/summary.md) | 52 | -35846.40 [-43609.24, -29121.69] (negative) | -36109.81 [-43853.99, -29312.76] (negative) | 0/52 | -27.796 [-30.513, -25.137] | 4715.10 [-1202.05, 11707.25] (not established) |
+| [INTC](INTC/summary.md) | 52 | -8118.11 [-10538.31, -5923.69] (negative) | -8141.54 [-10645.97, -5886.44] (negative) | 0/52 | -8.541 [-10.157, -7.036] | 1125.05 [-777.71, 3093.64] (not established) |
+| [MSFT](MSFT/summary.md) | 52 | -106598.01 [-127424.96, -88252.64] (negative) | -107098.25 [-127978.99, -88681.22] (negative) | 1/52 | -54.792 [-63.986, -46.657] | 9569.90 [1754.03, 18004.47] (positive) |
