@@ -1,7 +1,7 @@
 # AAPL: Avellaneda-Stoikov on real IEX data, day by day
 
 - Traded days: 58 (2026-10-02 to 2026-12-24)
-- Calibration-only days: 2; days without IEX data: 1
+- Calibration-only days: 2; days without IEX data: 2
 
 - IEX only: Alpaca's free plan carries the IEX exchange's own quotes and trades, a few percent of US volume. The strategy is simulated as if it quoted on IEX alone.
 - No queue position: IEX data has the best bid and ask, not the order-by-order book. The conservative rule fills a quote only on a trade through its price; the optimistic rule also on a trade at it. The truth lies between the two.
@@ -116,3 +116,4 @@ Inventory strategy at 2 ticks.
 | 2026-12-22 | 0.05321 | 0.2239 / 15.1 | -49203.47 | -49711.10 | 4000 | -18.081 | 100% quoted, 15753 trades |
 | 2026-12-23 | 0.05320 | 0.2130 / 15.1 | -89555.13 | -92625.65 | 3998 | -37.712 | 100% quoted, 11227 trades |
 | 2026-12-24 | 0.07376 | 0.1864 / 13.8 | -22123.90 | -22234.28 | 1147 | -59.152 | 100% quoted, 8810 trades |
+| 2026-12-25 | no IEX data |  |  |  |  |  |  |
